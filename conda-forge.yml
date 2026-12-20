@@ -8,7 +8,7 @@ github:
 conda_build:
   pkg_format: '2'
 bot:
-  inspection: hint-all
+  inspection: hint
 
 # `mamba` seems to fail around `autopep8`
 build_with_mambabuild: false
